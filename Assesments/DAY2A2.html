@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO</title>
+</head>
+<body>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <header>
+        <h1>My Portfolio 😁</h1>
+        <p>Welcome to my portfolio website! Here, you can learn more about me, my skills, and the projects I've worked on. Feel free to explore and get in touch!</p>
+        <a href="#contact">Hire Me!!</a>
+        
+    </header>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hi, I'm Suhas R, a passionate web developer with a love for creating beautiful and functional websites. I have experience in HTML, CSS, JavaScript, and various web development frameworks. I enjoy learning new technologies and staying up-to-date.</p>
+    </section>
+    <section id="skills">
+        <h3>Skills</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Node.js</li>
+        </ul>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <caption>Skills Table</caption>
+            <thead>
+                <tr>
+                    <th>Technology</th>
+                    <th>Proficiency</th>
+                    <th>Years of Experience</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>Advanced</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Advanced</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Intermediate</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>React</td>
+                    <td>Intermediate</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>Node.js</td>
+                    <td>Beginner</td>
+                    <td>1</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <section id="projects">
+        <h3>Projects</h3>
+        <div>
+            <h4>Project 1: Portfolio Website</h4>
+            <p>A personal portfolio website showcasing my skills and projects.</p>
+            <a href="">View Project</a>
+        </div>
+        <div>
+            <h4>Project 2: E-commerce Website</h4>
+            <p>An online store built with React and Node.js.</p>
+            <a href="">View Project</a>
+        </div>
+        <div>
+            <h4>Project 2: E-commerce Website</h4>
+            <p>An online store built with React and Node.js.</p>
+            <a href="">View Project</a>
+        </div>
+        <div>
+            <h4>Project 3: Blog Platform</h4>
+            <p>A blogging platform that allows users to create and share their own blogs.</p>
+            <a href="">View Project</a>
+        </div>
+        <div>
+            <h4>Project 4: Task Management App</h4>
+            <p>A task management application to help users organize their tasks and projects.</p>
+            <a href="">View Project</a>
+        </div>
+    </section>
+    <section id="contact">
+        <h3>Contact</h3>
+        <p>If you'd like to get in touch, please feel free to reach out via email or connect with me on LinkedIn.</p>
+        <a href="https://www.linkedin.com/in/suhas-r-284132375?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a><br>
+        <a href="https://github.com/suhasreddy2317">Github</a>
+        <br><br>
+    </section>
+    <form action="/submit" method="post">
+        <label for="name">Name:</label>
+        <input type="text" placeholder="Your name" required name="name" id="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" placeholder="Your email" required name="email" id="email"><br><br>
+        <label for="age">Age:</label>
+        <input type="number" placeholder="Your age" name="age" id="age"><br><br>
+        <label for="password">Password:</label>
+        <input type="password" placeholder="Your password" required name="password" id="password"><br><br>
+        <label for="subject">Subject:</label>
+        <select name="subject" id="subject">
+            <option value="select" selected disabled>Select a subject</option> 
+            <option value="aiml">Artificial Intelligence and Machine Learning</option>
+            <option value="cse">Computer Science and Engineering</option>
+            <option value="ece">Electronics and Communication Engineering</option>
+        </select>
+        <br><br>
+        <label for="message">Message:</label>
+        <textarea name="message" id="message" required rows="5" placeholder="Tell me about your interests." ></textarea>
+        <br><br>
+        <label for="resume">Upload Resume</label>
+        <input type="file" name="resume" id="resume" accept=".pdf,.doc,.docx">
+        <br><br>
+        <label for="">Date of Birth</label>
+        <input type="date" name="dob" id="dob">
+        <br><br>
+        <button type="submit">Submit</button>  
+    </form>
+    <footer>
+        <p>&copy; 2026 Suhas R.<br>All rights reserved.</p>
+    </footer>
+</body>
+</html>
