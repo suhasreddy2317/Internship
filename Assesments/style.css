@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: white;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: navy;
+    color: white;
+    padding:20px;
+}
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+}
+.nav-links a:hover{
+    color: lightblue;
+}
+.hero-section{
+    color: black;
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    padding: 40px;
+    text-align: center;
+}
+.hero-section h1{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.skills-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.skill-item{
+    background-color:aqua;
+    color: black;
+    border: 4px solid blue;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+.skill-item:hover{
+    background-color:dodgerblue;
+    box-shadow: 0 10px 30px white;
+    transform: translateY(-5px);
+}
+.projects-section{
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.projects-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 24px;
+    width: 100%;
+}
+.project-card{
+    background-color: lightblue;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding: 20px;
+    min-width: 0;
+}
+.project-card:hover{
+    transform: translateY(-10px);
+    background-color: aqua;
+    box-shadow: 0 10px 30px white;
+}
+.project-card img,
+.project-card iframe{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 12px;
+}
+.project-card img{
+    max-height: 200px;
+    object-fit: cover;
+}
+.project-card iframe{
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+@media (min-width: 768px){
+    .projects-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (min-width: 1024px){
+    .projects-grid{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+

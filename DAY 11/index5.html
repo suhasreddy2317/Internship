@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ 
+</head>
+ 
+<body>
+    <button onclick="saveName()">Save Name</button>
+    <button onclick="showName()">Show Name</button>
+    <script>
+        const student = {
+            name: "Alex",
+            age: 20
+        };
+
+        localStorage.setItem("student",JSON.stringify(student));
+        let data = localStorage.getItem("student");
+        console.log(data);
+
+        let result =JSON.parse(localStorage.getItem("student"));
+        console.log(result.name);
+        console.log(result.age);
+    </script>
+</body>
+</html>
+ 

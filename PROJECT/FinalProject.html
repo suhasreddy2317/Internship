@@ -18,6 +18,7 @@
     <meta name="twitter:description" content="Welcome to my portfolio website! Here, you can learn more about me, my skills, and the projects I've worked on.">
 
     <link rel="shortcut icon" href="../DAY 3/github.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
     
 </head>
 <body>
@@ -25,10 +26,10 @@
         <nav class="navbar">
             <div class="logo">My Portfolio</div>
             <ul class="nav-links">
-                <li><a href="">About</a></li>
-                <li><a href="">Skills</a></li>
-                <li><a href="">Projects</a></li>
-                <li><a href="">Contact</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
 
             <button class="theme-toggle" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">🌕</button>
@@ -53,7 +54,7 @@
             <h2>About Me</h2>
             <div class="about-content">
                 <figure class="about-image">
-                    <img src="../Assesments/Profile.jpeg" alt="Profile Image" width="150" height="150">
+                    <img src="./images (1).jpg" alt="Profile Image" width="150" height="150">
                     <figcaption>Suhas R</figcaption>
                 </figure>
                 <div class="about-text">
@@ -65,21 +66,11 @@
         <section class="skills-section" id="skills">
             <h2>Skills</h2>
             <div class="skills-grid">
-                <div class="skill-item">
-                    <h3>HTML</h3>
-                </div>
-                <div class="skill-item">
-                    <h3>CSS</h3>
-                </div>
-                <div class="skill-item">
-                    <h3>JavaScript</h3>
-                </div>
-                <div class="skill-item">
-                    <h3>React</h3>
-                </div>
-                <div class="skill-item">
-                    <h3>Node.js</h3>
-                </div>
+                <div class="skill-item">HTML</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">React</div>
+                <div class="skill-item">Node.js</div>
             </div>
         </section>
 
@@ -87,14 +78,50 @@
             <h2>Projects</h2>
             <div class="projects-grid">
                <article class="project-card" data-category="web">
-                <img src="../DAY 3/github.png" alt="Project 1" width="150" height="200">
+                <img src="../DAY 3/github.png" alt="Project 1" width="50" height="50">
                 <h3>Weather App</h3>
                 <p>Real-time weather dashboard using OpenWeatherMap API.</p>
                 <div class="project-tags">
-                    <span class="tag">React</span>
+                    <span class="tag">React</span><br>
                     <span class="tag">API</span>
                 </div>
-                <a href="" class="btn">Live Demo</a>
+                <a href="" class="btn">Live Demo</a><br>
+                <a href="" class="btn">GitHub</a>
+               </article>
+
+               <article class="project-card" data-category="web">
+                <img src="../DAY 3/github.png" alt="Project 2" width="50" height="50">
+                <h3>Task Manager</h3>
+                <p>A simple productivity app for organizing daily tasks with drag-and-drop lists.</p>
+                <div class="project-tags">
+                    <span class="tag">JavaScript</span><br>
+                    <span class="tag">UI</span>
+                </div>
+                <a href="" class="btn">Live Demo</a><br>
+                <a href="" class="btn">GitHub</a>
+               </article>
+
+               <article class="project-card" data-category="web">
+                <img src="../DAY 3/github.png" alt="Project 3" width="50" height="50">
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio site built with HTML, CSS, and responsive design principles.</p>
+                <div class="project-tags">
+                    <span class="tag">HTML</span><br>
+                    <span class="tag">CSS</span>
+                </div>
+                <a href="" class="btn">Live Demo</a><br>
+                <a href="" class="btn">GitHub</a>
+               </article>
+
+               <article class="project-card" data-category="web">
+                <img src="../DAY 3/github.png" alt="Project 1" width="50" height="50">
+                <h3>Talking Tom</h3>
+                <p>Real-time talking cat which works with your voice.</p>
+                <div class="project-tags">
+                    <span class="tag">React</span><br>
+                    <span class="tag">API</span>
+                </div>
+                <a href="" class="btn">Live Demo</a><br>
                 <a href="" class="btn">GitHub</a>
                </article>
             </div>
@@ -115,17 +142,19 @@
                     <label for="message">Message</label>
                     <textarea id="message" name="message" rows="5" required></textarea>
                 </div><br>
-                <button type="submit" class="btn btn-primary">Send Message</button>
+                <button id =send-message type="submit" class="btn btn-tertiary">Send Message</button>
             </form>
+        </section>
 
-            <footer>
-                <p><span>&copy; 2026 Suhas R. Built with HTML, CSS, and JavaScript.</span></p>
+            <footer class="site-footer">
+                <p><span class="footer-year"></span> &copy; Suhas R. Built with HTML, CSS, and JavaScript.</p>
+
+                <nav arial-label="Social Media Links">
+                    <a href="">LinkedIn</a>
+                    <a href="">GitHub</a>
+                </nav>
             </footer>
-
-            <nav arial-label="Social Media Links">
-                <a href="">LinkedIn</a>
-                <a href="">GitHub</a>
-            </nav>
     </main>
+    <script src="./script.js"></script>
 </body>
 </html>

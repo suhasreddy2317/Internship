@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <meta name="description" content="Full Stack Developer">
+    <meta name="keywords" content="Web Developer, HTML, CSS, JavaScript, React, Portfolio">
+    <meta name="author" content="Suhas Reddy">
+    <meta property="og:title" content="Suhas | Full Stack Developer">
+    <meta property="og:description" content="Welcome to my portfolio website! Here, you can learn more about me, my skills, and the projects I've worked on.">
+    <meta property="og:image" content="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlLy-9Azg2U7sK7K7hvKZhTK6_VyD-mphtJkQG-ueBMQ&s=10">
+    <meta property="og:url" content="http://127.0.0.1:5500/PROJECT/index.html">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Suhas | Full Stack Developer">
+    <meta name="twitter:description" content="Welcome to my portfolio website! Here, you can learn more about me, my skills, and the projects I've worked on.">
+
+    <link rel="shortcut icon" href="../DAY 3/github.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="logo">My Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+                <button class="theme-toggle" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">🌕</button>
+                <button class="menu-toggle" aria-label="Toggle Navigation" aria-expanded="false">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section" id="hero">
+            <h1>Hi, <span class="highlight">I'm Suhas R</span></h1>
+            <p class="tagline"><strong>I'm a Full Stack Developer. I build applications which are beautiful and easy to access.</strong></p>
+            <div class="hero-buttons">
+                <a href="" class="btn btn-primary">View My Work</a><br>
+                <a href="" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <figure class="about-image">
+                    <img src="../Assesments/Profile.jpeg" alt="Profile Image" width="150" height="150">
+                    <figcaption>Suhas R</figcaption>
+                </figure>
+                <div class="about-text">
+                    <p><em>Hello! I'm Suhas R, a passionate Full Stack Developer.</em></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section" id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">HTML</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">React</div>
+                <div class="skill-item">Node.js</div>
+            </div>
+        </section>
+
+        <section class="projects-section" id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+               <article class="project-card" data-category="web">
+                <img src="../DAY 3/github.png" alt="Project 1" width="50" height="50">
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio site built with HTML, CSS, and responsive design principles.</p>
+                <div class="project-tags">
+                    <span class="tag">HTML</span><br>
+                    <span class="tag">CSS</span>
+                </div>
+                <a href="" class="btn">Live Demo</a><br>
+                <a href="" class="btn">GitHub</a><br>
+                <iframe width="360" height="215" src="https://www.youtube.com/embed/jefp7vkPnuE?si=-PKcXpiQsn3NI2nn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    <p>Your browser does not support embedded videos. Please watch the demo on YouTube.</p>
+                </iframe>
+               </article>
+
+               <article class="project-card" data-category="web">
+                <img src="../DAY 3/github.png" alt="Project 2" width="50" height="50">
+                <h3>Task Manager</h3>
+                <p>A simple productivity app for organizing daily tasks with drag-and-drop lists.</p>
+                <div class="project-tags">
+                    <span class="tag">JavaScript</span><br>
+                    <span class="tag">UI</span>
+                </div>
+                <a href="" class="btn">Live Demo</a><br>
+                <a href="" class="btn">GitHub</a><br>
+                <iframe width="360" height="215" src="https://www.youtube.com/embed/IB8dn5p0RvA?si=h8_QR1cmO2NPdECY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                <p>Your browser does not support embedded videos. Please watch the demo on YouTube.</p>
+                </iframe>
+               </article>
+
+               <article class="project-card" data-category="web">
+                <img src="../DAY 3/github.png" alt="Project 3" width="50" height="50">
+                <h3>E-Commerce Site</h3>
+                    <p>A fully functional online store with product listings, shopping cart, and checkout process.</p>
+                <div class="project-tags">
+                    <span class="tag">HTML</span><br>
+                    <span class="tag">CSS</span>
+                </div>
+                <a href="" class="btn">Live Demo</a><br>
+                <a href="" class="btn">GitHub</a><br>
+                <iframe width="360" height="215" src="https://www.youtube.com/embed/Q3x6C9c5AFE?si=LwlNjt_2jEFo5QeN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    <p>Your browser does not support embedded videos. Please watch the demo on YouTube.</p>
+                </iframe>
+               </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <h2>Get in Touch</h2>
+            <form action="/submit" method="post">
+        <label for="name">Name:</label>
+        <input type="text" placeholder="Your name" required name="name" id="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" placeholder="Your email" required name="email" id="email"><br><br>
+        <label for="age">Age:</label>
+        <input type="number" placeholder="Your age" name="age" id="age"><br><br>
+        <label for="password">Password:</label>
+        <input type="password" placeholder="Your password" required name="password" id="password"><br><br>
+        <label for="subject">Subject:</label>
+        <select name="subject" id="subject">
+            <option value="select" selected disabled>Select a subject</option> 
+            <option value="aiml">Artificial Intelligence and Machine Learning</option>
+            <option value="cse">Computer Science and Engineering</option>
+            <option value="ece">Electronics and Communication Engineering</option>
+        </select>
+        <br><br>
+        <label for="message">Message:</label>
+        <textarea name="message" id="message" required rows="5" placeholder="Tell me about your interests." ></textarea>
+        <br><br>
+        <label for="resume">Upload Resume</label>
+        <input type="file" name="resume" id="resume" accept=".pdf,.doc,.docx">
+        <br><br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" name="dob" id="dob">
+        <br><br>
+        <button type="submit">Submit</button>  
+        </form>
+
+        <footer>
+            <p><span>&copy; 2026 Suhas R. Built with HTML, CSS, and JavaScript.</span></p>
+        </footer>
+
+        <nav arial-label="Social Media Links">
+            <a href="">LinkedIn</a>
+            <a href="">GitHub</a>
+        </nav>
+    </main>
+</body>
+</html>
